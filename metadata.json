@@ -1,0 +1,6 @@
+{
+  "name": "Snowflakes and Balloons Presenter",
+  "description": "A formal presentation application providing high-fidelity visual particle simulations of medium-sized falling snowflakes and rising balloons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
